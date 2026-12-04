@@ -1,0 +1,27 @@
+{
+  "raw_rows": 12330,
+  "duplicates_removed": 125,
+  "missing_values": 0,
+  "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "clean_rows": 12205,
+  "train_rows": 9764,
+  "test_rows": 2441,
+  "train_purchases": 1526,
+  "test_purchases": 382,
+  "seed": 42,
+  "selected_by_cv": "forest_full",
+  "python": "3.13.1",
+  "sklearn": "1.9.1",
+  "pandas": "3.1.1",
+  "numpy": "2.5.4",
+  "cv_folds": 3,
+  "threshold": 0.5,
+  "bootstrap_repetitions": 1000,
+  "reduced_features": [
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "ExitRates",
+    "Month",
+    "VisitorType"
+  ]
+}
