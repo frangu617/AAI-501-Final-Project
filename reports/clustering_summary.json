@@ -1,0 +1,87 @@
+{
+  "best_k": 3,
+  "silhouette": {
+    "2": 0.457,
+    "3": 0.485,
+    "4": 0.463,
+    "5": 0.411,
+    "6": 0.415
+  },
+  "overall_train_rate": 0.15628840639082342,
+  "profiles": [
+    {
+      "cluster": 2,
+      "sessions": 1295,
+      "purchases": 347,
+      "purchase_rate": 0.268,
+      "product_pages": 97.0973,
+      "product_seconds": 3816.5732,
+      "bounce_rate": 0.0064,
+      "exit_rate": 0.0198
+    },
+    {
+      "cluster": 0,
+      "sessions": 7735,
+      "purchases": 1175,
+      "purchase_rate": 0.1519,
+      "product_pages": 23.9518,
+      "product_seconds": 879.0172,
+      "bounce_rate": 0.0091,
+      "exit_rate": 0.0321
+    },
+    {
+      "cluster": 1,
+      "sessions": 734,
+      "purchases": 4,
+      "purchase_rate": 0.0054,
+      "product_pages": 3.3161,
+      "product_seconds": 62.7685,
+      "bounce_rate": 0.1626,
+      "exit_rate": 0.1782
+    }
+  ],
+  "month_rate": {
+    "Feb": 1.66,
+    "Mar": 10.32,
+    "May": 10.96,
+    "June": 10.18,
+    "Jul": 15.28,
+    "Aug": 17.55,
+    "Sep": 19.2,
+    "Oct": 20.95,
+    "Nov": 25.49,
+    "Dec": 12.66
+  },
+  "month_sessions": {
+    "Feb": 181,
+    "Mar": 1860,
+    "May": 3329,
+    "June": 285,
+    "Jul": 432,
+    "Aug": 433,
+    "Sep": 448,
+    "Oct": 549,
+    "Nov": 2982,
+    "Dec": 1706
+  },
+  "behavior": {
+    "No purchase": {
+      "Administrative": 2.143,
+      "Informational": 0.457,
+      "ProductRelated": 29.05,
+      "ProductRelated_Duration": 1082.977,
+      "BounceRates": 0.023,
+      "ExitRates": 0.046,
+      "PageValues": 2.0
+    },
+    "Purchase": {
+      "Administrative": 3.394,
+      "Informational": 0.786,
+      "ProductRelated": 48.21,
+      "ProductRelated_Duration": 1876.21,
+      "BounceRates": 0.005,
+      "ExitRates": 0.02,
+      "PageValues": 27.265
+    }
+  }
+}
