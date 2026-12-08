@@ -175,8 +175,7 @@ Reviewable outputs:
 
 - [Final report (Word)](reports/final_report.docx),
   [PDF export](reports/final_report.pdf), and
-  [plain-text version](reports/final_report.txt). The older
-  `final_report_rough_draft.*` files are superseded.
+  [plain-text version](reports/final_report.txt).
 - [Test scores](reports/test_metrics.csv), [all tuning candidates](reports/cv_results.csv),
   [uncertainty intervals](reports/bootstrap_intervals.csv), and
   [visitor comparisons](reports/visitor_metrics.csv).
@@ -207,8 +206,7 @@ The redesigned [PowerPoint](reports/project_presentation.pptx) contains 21 main
 slides plus references and a results appendix. Speaker notes provide suggested
 pacing for a 20–30 minute team presentation and optional presenter handoffs.
 Add the recording URL on the title slide before submission, and confirm team
-roles and AI disclosures. The earlier deck is preserved as
-`reports/project_presentation_original.pptx`.
+roles and AI disclosures. Earlier versions are available in Git history.
 
 View the [slide overview](reports/presentation_preview.jpg). To rebuild the
 editable deck from saved results without retraining models:

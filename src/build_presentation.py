@@ -6,7 +6,6 @@ and this builder on December 4, 2026. Team review is required.
 
 from pathlib import Path
 import json
-import shutil
 import pandas as pd
 import matplotlib
 
@@ -857,8 +856,6 @@ finish(
 )
 
 path = OUT / "project_presentation.pptx"
-if path.exists() and not (OUT / "project_presentation_original.pptx").exists():
-    shutil.copy2(path, OUT / "project_presentation_original.pptx")
 prs.save(path)
 for i, img in enumerate(previews, 1):
     img.save(ASSETS / f"slide_{i:02}.png")
